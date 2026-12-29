@@ -60,3 +60,9 @@
 - [상세 분석 · 지표 정의 · 한계](docs/analysis.md)
 - [BigQuery SQL 발췌와 입력 뷰 설명](sql/README.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+원본 BigQuery 뷰 3개와 별도로, 합성 데이터로 집계 후 결합과 분모 0 제외 규칙을 검증합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt) · [BigQuery SQL](sql/)
